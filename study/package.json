@@ -16,7 +16,8 @@
   },
   "scripts": {
     "build": "tsc --project ./tsconfig.json",
-    "check-links": "tsx scripts/checkLinks.ts"
+    "check-links": "tsx scripts/checkLinks.ts",
+    "test": "tsx --test scripts/checkScripts.test.ts"
   },
   "author": "Clockwork Labs",
   "license": "ISC"
