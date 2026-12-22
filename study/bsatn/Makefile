@@ -1,4 +1,4 @@
-all: bsatn-spec.html bsatn-spec.pdf
+all: spec.html spec.pdf
 
 %.html: %.tex
 	cat katex-header.html >$@
